@@ -1,106 +1,574 @@
 <!doctype html>
 <html lang="ru">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101613">
-  <title>True Mile — знай, сколько остаётся</title>
-  <meta name="description" content="Личный дневник таксиста для Android. Смены, заказы, расходы и реальный заработок с учётом автомобиля. Работает без интернета и регистрации.">
-  <link rel="canonical" href="https://true-mile.rulerom.com/">
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="ru_RU">
-  <meta property="og:title" content="True Mile — знай, сколько остаётся">
-  <meta property="og:description" content="Каждый километр — в свою пользу. Личный дневник смен и расходов для водителей такси.">
-  <meta property="og:url" content="https://true-mile.rulerom.com/">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
-  <script src="calculator.js" type="module"></script>
-</head>
-<body>
-  <a class="skip-link" href="#main">К содержимому</a>
-  <header class="header wrap">
-    <a class="brand" href="#" aria-label="True Mile — главная"><img src="favicon.svg" width="34" height="34" alt=""><span>true mile<span class="brand-period">.</span></span></a>
-    <nav aria-label="Основная навигация"><a href="#features">Возможности</a><a href="#calculator">Калькулятор</a><a class="nav-download" href="#download">Скачать приложение</a></nav>
-  </header>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101613" />
+    <title>True Mile — знай, сколько остаётся</title>
+    <meta
+      name="description"
+      content="Личный дневник таксиста для Android. Смены, заказы, расходы и реальный заработок с учётом автомобиля. Работает без интернета и регистрации."
+    />
+    <link rel="canonical" href="https://truemile.ru/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:title" content="True Mile — знай, сколько остаётся" />
+    <meta
+      property="og:description"
+      content="Каждый километр — в свою пользу. Личный дневник смен и расходов для водителей такси."
+    />
+    <meta property="og:url" content="https://truemile.ru/" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="calculator.js" type="module"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">К содержимому</a>
+    <header class="header wrap">
+      <a class="brand" href="#" aria-label="True Mile — главная"
+        ><img src="favicon.svg" width="34" height="34" alt="" /><span
+          >true mile<span class="brand-period">.</span></span
+        ></a
+      >
+      <nav aria-label="Основная навигация">
+        <a href="#features">Возможности</a><a href="#calculator">Калькулятор</a
+        ><a class="nav-download" href="#download">Скачать приложение</a>
+      </nav>
+    </header>
 
-  <main id="main">
-    <section class="hero wrap" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="line-mark" aria-hidden="true"></span>Для тех, кто за рулём</div>
-        <h1 id="hero-title">Каждый<br>километр.<br><span>В свою пользу.</span></h1>
-        <p class="hero-description">Выручка ещё не заработок. Учитывай расходы, следи за сменами и знай, сколько действительно остаётся тебе.</p>
-        <div class="hero-actions"><a class="button primary" href="#download">Попробовать на Android</a><a class="text-link" href="#calculator">Посчитать свою смену</a></div>
-        <div class="hero-notes"><span>Без регистрации</span><span>Работает офлайн</span><span>Твои данные у тебя</span></div>
-      </div>
-      <div class="hero-visual">
-        <div class="route-art" aria-hidden="true"><svg viewBox="0 0 650 650" fill="none"><path class="route-grid" d="M0 130H650M0 260H650M0 390H650M0 520H650M130 0V650M260 0V650M390 0V650M520 0V650"/><path class="route-path" d="M50 510H125Q155 510 155 480V200Q155 170 185 170H480Q510 170 510 200V375Q510 405 540 405H620"/><circle cx="50" cy="510" r="9" fill="#b9ef66"/><circle cx="620" cy="405" r="9" fill="#b9ef66"/></svg></div>
-        <div class="floating-note"><span class="note-symbol" aria-hidden="true">✓</span><div><strong>Вся смена в одном месте</strong><span>От первого заказа до итога дня</span></div></div>
-        <div class="phone" aria-label="Иллюстрация отчёта о смене. Все цифры — пример, не данные пользователя.">
-          <div class="phone-top" aria-hidden="true"><span>19:41</span><span class="camera"></span><span>▰</span></div>
-          <div class="phone-body">
-            <div class="phone-brand">TRUE MILE</div>
-            <div class="phone-heading"><h2>Моя смена</h2><span class="live-label">На линии</span></div>
-            <div class="phone-date">Воскресенье · Haval Jolion</div>
-            <div class="profit-panel"><span>Расчётная прибыль</span><strong>2 055 <small>₽</small></strong><span class="profit-rate">205,50 ₽ / рабочий час</span><div class="profit-mini-chart" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
-            <div class="phone-metrics"><div><span>Выручка</span><strong>8 000 ₽</strong></div><div><span>Расходы</span><strong>5 945 ₽</strong></div><div><span>Пробег</span><strong>250 км</strong></div><div><span>На работе</span><strong>10 часов</strong></div></div>
-            <div class="phone-buttons" aria-hidden="true"><span>+ Заказ</span><span>+ Расход</span></div>
-            <div class="phone-bottom" aria-hidden="true"><span class="active">◷<small>Смена</small></span><span>▤<small>Дневник</small></span><span>▥<small>Статистика</small></span><span>◇<small>Гараж</small></span></div>
+    <main id="main">
+      <section class="hero wrap" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="line-mark" aria-hidden="true"></span>Для тех, кто за
+            рулём
+          </div>
+          <h1 id="hero-title">
+            Каждый<br />километр.<br /><span>В свою пользу.</span>
+          </h1>
+          <p class="hero-description">
+            Выручка ещё не заработок. Учитывай расходы, следи за сменами и знай,
+            сколько действительно остаётся тебе.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#download">Попробовать на Android</a
+            ><a class="text-link" href="#calculator">Посчитать свою смену</a>
+          </div>
+          <div class="hero-notes">
+            <span>Без регистрации</span><span>Работает офлайн</span
+            ><span>Твои данные у тебя</span>
           </div>
         </div>
-        <div class="visual-caption">Пример отчёта · иллюстрация интерфейса</div>
-      </div>
-    </section>
-
-    <div class="manifesto"><div class="wrap manifesto-inner"><p>Ты ведёшь машину.<br><strong>True Mile ведёт учёт.</strong></p><span>Смены. Деньги. Километры.<br> Всё, что нужно для честного итога дня.</span></div></div>
-
-    <section class="section wrap" id="features" aria-labelledby="features-title">
-      <div class="section-heading"><div><div class="eyebrow">Твоя работа — в цифрах</div><h2 id="features-title">Меньше догадок.<br>Больше ясности.</h2></div><p>Четыре раздела, которые помогают увидеть работу целиком. От начала смены до стоимости каждого километра.</p></div>
-      <div class="feature-grid">
-        <article class="feature feature-shift"><div class="feature-icon" aria-hidden="true">◷</div><h3>Смена под контролем</h3><p>Заказы, комиссии, расходы и перерывы. Записывай по ходу работы и смотри предварительный результат.</p><div class="mini-ledger" aria-hidden="true"><div><span class="ledger-dot lime"></span><span>Заказ</span><b>+ 640 ₽</b></div><div><span class="ledger-dot orange"></span><span>Заправка</span><b>− 2 000 ₽</b></div><div><span class="ledger-dot lime"></span><span>Заказ</span><b>+ 480 ₽</b></div></div><span class="example-label">Пример записей</span></article>
-        <article class="feature"><div class="feature-icon" aria-hidden="true">▤</div><h3>Дневник без потерь</h3><p>Сохраняй историю смен и возвращайся к любому заказу. Выгружай свои записи в JSON.</p><div class="feature-footer">История остаётся на устройстве</div></article>
-        <article class="feature"><div class="feature-icon" aria-hidden="true">▥</div><h3>Понятная статистика</h3><p>Выручка, расходы, прибыль за рабочий час и результаты прошлых смен. На основе твоих записей.</p><div class="feature-footer">Сравнивай свои смены</div></article>
-        <article class="feature feature-garage"><div class="feature-icon" aria-hidden="true">◇</div><h3>Свой автомобиль.<br>Или арендованный.</h3><p>Укажи расход и цену топлива, амортизацию или аренду. Приложение учтёт эти параметры в результате смены.</p><div class="garage-tag"><span>Топливо</span><span>Аренда / амортизация</span><span>Комиссии</span></div></article>
-      </div>
-    </section>
-
-    <section class="calculator-section" id="calculator" aria-labelledby="calc-title">
-      <div class="wrap calculator-layout">
-        <div class="calculator-copy"><div class="eyebrow">Проверь свою экономику</div><h2 id="calc-title">А сколько<br> остаётся тебе?</h2><p>Введи цифры обычной смены. Посмотри, как топливо, автомобиль и комиссии влияют на заработок.</p><div class="calculation-note"><span aria-hidden="true">≈</span><p>Это оценка по твоим вводным. Заправка и потраченное топливо — разные вещи: здесь считаем стоимость топлива, израсходованного за смену.</p></div><p class="calculator-privacy">Расчёт выполняется в браузере. Введённые данные никуда не отправляются.</p></div>
-        <div class="calculator-card">
-          <form id="shift-calculator" novalidate>
-            <fieldset class="ownership"><legend class="sr-only">Тип автомобиля</legend><label><input type="radio" name="ownership" value="rent" checked><span>Арендованный</span></label><label><input type="radio" name="ownership" value="own"><span>Свой автомобиль</span></label></fieldset>
-            <div class="input-grid">
-              <label for="revenue">Выручка до комиссий, ₽<input id="revenue" name="revenue" type="number" inputmode="decimal" value="8000" min="0" max="10000000" step="0.01" required></label>
-              <label for="distance">Пробег за смену, км<input id="distance" name="distance" type="number" inputmode="decimal" value="250" min="0" max="10000" step="0.1" required></label>
-              <label for="hours">Рабочее время, ч<input id="hours" name="hours" type="number" inputmode="decimal" value="10" min="0" max="168" step="0.1" required></label>
-              <label for="rent" id="rent-field">Аренда за смену, ₽<input id="rent" name="rent" type="number" inputmode="decimal" value="2000" min="0" max="1000000" step="0.01" required></label>
-              <label for="wear" id="wear-field" hidden>Амортизация, ₽/км<input id="wear" name="wear" type="number" inputmode="decimal" value="7" min="0" max="1000" step="0.01" disabled required></label>
-              <label for="consumption">Расход, л/100 км<input id="consumption" name="consumption" type="number" inputmode="decimal" value="10" min="0" max="100" step="0.1" required></label>
-              <label for="fuel-price">Топливо, ₽/л<input id="fuel-price" name="fuelPrice" type="number" inputmode="decimal" value="65" min="0" max="1000" step="0.01" required></label>
-              <label for="commission">Комиссии, %<input id="commission" name="commission" type="number" inputmode="decimal" value="20" min="0" max="100" step="0.1" required></label>
-              <label for="tax">Резерв налога, %<input id="tax" name="tax" type="number" inputmode="decimal" value="4" min="0" max="100" step="0.1" required></label>
-              <label for="other" class="full-width">Питание и другие расходы, ₽<input id="other" name="other" type="number" inputmode="decimal" value="400" min="0" max="1000000" step="0.01" required></label>
+        <div class="hero-visual">
+          <div class="route-art" aria-hidden="true">
+            <svg viewBox="0 0 650 650" fill="none">
+              <path
+                class="route-grid"
+                d="M0 130H650M0 260H650M0 390H650M0 520H650M130 0V650M260 0V650M390 0V650M520 0V650"
+              />
+              <path
+                class="route-path"
+                d="M50 510H125Q155 510 155 480V200Q155 170 185 170H480Q510 170 510 200V375Q510 405 540 405H620"
+              />
+              <circle cx="50" cy="510" r="9" fill="#b9ef66" />
+              <circle cx="620" cy="405" r="9" fill="#b9ef66" />
+            </svg>
+          </div>
+          <div class="floating-note">
+            <span class="note-symbol" aria-hidden="true">✓</span>
+            <div>
+              <strong>Вся смена в одном месте</strong
+              ><span>От первого заказа до итога дня</span>
             </div>
-            <p class="input-error" id="calc-error" role="status" hidden>Проверь поля: нужны неотрицательные числа в указанном диапазоне.</p>
-            <noscript><p class="input-error">Для интерактивного расчёта включи JavaScript.</p></noscript>
-          </form>
-          <div id="calc-result" class="calc-result" aria-live="polite" aria-atomic="true">
-            <span class="result-label">Расчётная прибыль за смену</span><output id="profit" for="revenue distance hours rent wear consumption fuel-price commission tax other">2 055 ₽</output>
-            <div class="result-rates"><span><strong id="hourly">205,50 ₽</strong> / час</span><span><strong id="per-km">8,22 ₽</strong> / км</span></div>
-            <div class="cost-bar" aria-hidden="true"><span id="bar-profit"></span><span id="bar-fees"></span><span id="bar-fuel"></span><span id="bar-car"></span><span id="bar-other"></span></div>
-            <dl class="cost-breakdown"><div><dt><i class="dot-fees"></i>Комиссии</dt><dd id="cost-fees">1 600 ₽</dd></div><div><dt><i class="dot-fuel"></i>Топливо</dt><dd id="cost-fuel">1 625 ₽</dd></div><div><dt><i class="dot-car"></i><span id="car-cost-label">Аренда</span></dt><dd id="cost-car">2 000 ₽</dd></div><div><dt><i class="dot-other"></i>Прочие расходы и налог</dt><dd id="cost-other">720 ₽</dd></div></dl>
           </div>
-          <p class="calc-disclaimer">Начальные цифры — пример. Налог рассчитан как заданный процент со всей выручки; фактическая налоговая база может отличаться. Амортизация — потеря стоимости автомобиля, обслуживание учитывай в прочих расходах.</p>
+          <div
+            class="phone"
+            aria-label="Иллюстрация отчёта о смене. Все цифры — пример, не данные пользователя."
+          >
+            <div class="phone-top" aria-hidden="true">
+              <span>19:41</span><span class="camera"></span><span>▰</span>
+            </div>
+            <div class="phone-body">
+              <div class="phone-brand">TRUE MILE</div>
+              <div class="phone-heading">
+                <h2>Моя смена</h2>
+                <span class="live-label">На линии</span>
+              </div>
+              <div class="phone-date">Воскресенье · Haval Jolion</div>
+              <div class="profit-panel">
+                <span>Расчётная прибыль</span
+                ><strong>2 055 <small>₽</small></strong
+                ><span class="profit-rate">205,50 ₽ / рабочий час</span>
+                <div class="profit-mini-chart" aria-hidden="true">
+                  <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i
+                  ><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i
+                  ><i></i><i></i><i></i>
+                </div>
+              </div>
+              <div class="phone-metrics">
+                <div><span>Выручка</span><strong>8 000 ₽</strong></div>
+                <div><span>Расходы</span><strong>5 945 ₽</strong></div>
+                <div><span>Пробег</span><strong>250 км</strong></div>
+                <div><span>На работе</span><strong>10 часов</strong></div>
+              </div>
+              <div class="phone-buttons" aria-hidden="true">
+                <span>+ Заказ</span><span>+ Расход</span>
+              </div>
+              <div class="phone-bottom" aria-hidden="true">
+                <span class="active">◷<small>Смена</small></span
+                ><span>▤<small>Дневник</small></span
+                ><span>▥<small>Статистика</small></span
+                ><span>◇<small>Гараж</small></span>
+              </div>
+            </div>
+          </div>
+          <div class="visual-caption">
+            Пример отчёта · иллюстрация интерфейса
+          </div>
+        </div>
+      </section>
+
+      <div class="manifesto">
+        <div class="wrap manifesto-inner">
+          <p>Ты ведёшь машину.<br /><strong>True Mile ведёт учёт.</strong></p>
+          <span
+            >Смены. Деньги. Километры.<br />
+            Всё, что нужно для честного итога дня.</span
+          >
         </div>
       </div>
-    </section>
 
-    <section class="section wrap principles" aria-labelledby="principles-title"><div><div class="eyebrow">На твоей стороне</div><h2 id="principles-title">Личный дневник.<br>В буквальном смысле.</h2></div><div class="principle-list"><article><span aria-hidden="true">◎</span><div><h3>Без аккаунта и интернета</h3><p>Установи, настрой автомобиль и начни смену. Учёт работает локально.</p></div></article><article><span aria-hidden="true">⌖</span><div><h3>GPS — по желанию</h3><p>Включай запись пробега во время смены. Итог сверяется по одометру; адаптер OBD не нужен.</p></div></article><article><span aria-hidden="true">□</span><div><h3>Твои записи остаются твоими</h3><p>Данные приложения хранятся на телефоне. Экспортируй журнал, чтобы сохранить копию.</p></div></article></div></section>
+      <section
+        class="section wrap"
+        id="features"
+        aria-labelledby="features-title"
+      >
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">Твоя работа — в цифрах</div>
+            <h2 id="features-title">Меньше догадок.<br />Больше ясности.</h2>
+          </div>
+          <p>
+            Четыре раздела, которые помогают увидеть работу целиком. От начала
+            смены до стоимости каждого километра.
+          </p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature feature-shift">
+            <div class="feature-icon" aria-hidden="true">◷</div>
+            <h3>Смена под контролем</h3>
+            <p>
+              Заказы, комиссии, расходы и перерывы. Записывай по ходу работы и
+              смотри предварительный результат.
+            </p>
+            <div class="mini-ledger" aria-hidden="true">
+              <div>
+                <span class="ledger-dot lime"></span><span>Заказ</span
+                ><b>+ 640 ₽</b>
+              </div>
+              <div>
+                <span class="ledger-dot orange"></span><span>Заправка</span
+                ><b>− 2 000 ₽</b>
+              </div>
+              <div>
+                <span class="ledger-dot lime"></span><span>Заказ</span
+                ><b>+ 480 ₽</b>
+              </div>
+            </div>
+            <span class="example-label">Пример записей</span>
+          </article>
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">▤</div>
+            <h3>Дневник без потерь</h3>
+            <p>
+              Сохраняй историю смен и возвращайся к любому заказу. Выгружай свои
+              записи в JSON.
+            </p>
+            <div class="feature-footer">История остаётся на устройстве</div>
+          </article>
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">▥</div>
+            <h3>Понятная статистика</h3>
+            <p>
+              Выручка, расходы, прибыль за рабочий час и результаты прошлых
+              смен. На основе твоих записей.
+            </p>
+            <div class="feature-footer">Сравнивай свои смены</div>
+          </article>
+          <article class="feature feature-garage">
+            <div class="feature-icon" aria-hidden="true">◇</div>
+            <h3>Свой автомобиль.<br />Или арендованный.</h3>
+            <p>
+              Укажи расход и цену топлива, амортизацию или аренду. Приложение
+              учтёт эти параметры в результате смены.
+            </p>
+            <div class="garage-tag">
+              <span>Топливо</span><span>Аренда / амортизация</span
+              ><span>Комиссии</span>
+            </div>
+          </article>
+        </div>
+      </section>
 
-    <section class="download-section wrap" id="download" aria-labelledby="download-title"><div class="download-card"><div><div class="eyebrow">True Mile для Android</div><h2 id="download-title">Следующая смена —<br>с ясным итогом.</h2><p>Первый рабочий срез уже можно попробовать.<br>Начни с настройки автомобиля в «Гараже».</p></div><div class="download-actions"><a class="button primary download-button" href="downloads/true-mile-0.1.0.apk" download>Скачать APK<span>v0.1.0 · <span id="apk-size">9,8 МБ</span></span></a><span class="download-meta">Android 8.0 и новее · тестовая сборка</span><a class="checksum-link" href="downloads/SHA256SUMS">Контрольная сумма SHA-256</a></div></div></section>
+      <section
+        class="calculator-section"
+        id="calculator"
+        aria-labelledby="calc-title"
+      >
+        <div class="wrap calculator-layout">
+          <div class="calculator-copy">
+            <div class="eyebrow">Проверь свою экономику</div>
+            <h2 id="calc-title">
+              А сколько<br />
+              остаётся тебе?
+            </h2>
+            <p>
+              Введи цифры обычной смены. Посмотри, как топливо, автомобиль и
+              комиссии влияют на заработок.
+            </p>
+            <div class="calculation-note">
+              <span aria-hidden="true">≈</span>
+              <p>
+                Это оценка по твоим вводным. Заправка и потраченное топливо —
+                разные вещи: здесь считаем стоимость топлива, израсходованного
+                за смену.
+              </p>
+            </div>
+            <p class="calculator-privacy">
+              Расчёт выполняется в браузере. Введённые данные никуда не
+              отправляются.
+            </p>
+          </div>
+          <div class="calculator-card">
+            <form id="shift-calculator" novalidate>
+              <fieldset class="ownership">
+                <legend class="sr-only">Тип автомобиля</legend>
+                <label
+                  ><input
+                    type="radio"
+                    name="ownership"
+                    value="rent"
+                    checked
+                  /><span>Арендованный</span></label
+                ><label
+                  ><input type="radio" name="ownership" value="own" /><span
+                    >Свой автомобиль</span
+                  ></label
+                >
+              </fieldset>
+              <div class="input-grid">
+                <label for="revenue"
+                  >Выручка до комиссий, ₽<input
+                    id="revenue"
+                    name="revenue"
+                    type="number"
+                    inputmode="decimal"
+                    value="8000"
+                    min="0"
+                    max="10000000"
+                    step="0.01"
+                    required
+                /></label>
+                <label for="distance"
+                  >Пробег за смену, км<input
+                    id="distance"
+                    name="distance"
+                    type="number"
+                    inputmode="decimal"
+                    value="250"
+                    min="0"
+                    max="10000"
+                    step="0.1"
+                    required
+                /></label>
+                <label for="hours"
+                  >Рабочее время, ч<input
+                    id="hours"
+                    name="hours"
+                    type="number"
+                    inputmode="decimal"
+                    value="10"
+                    min="0"
+                    max="168"
+                    step="0.1"
+                    required
+                /></label>
+                <label for="rent" id="rent-field"
+                  >Аренда за смену, ₽<input
+                    id="rent"
+                    name="rent"
+                    type="number"
+                    inputmode="decimal"
+                    value="2000"
+                    min="0"
+                    max="1000000"
+                    step="0.01"
+                    required
+                /></label>
+                <label for="wear" id="wear-field" hidden
+                  >Амортизация, ₽/км<input
+                    id="wear"
+                    name="wear"
+                    type="number"
+                    inputmode="decimal"
+                    value="7"
+                    min="0"
+                    max="1000"
+                    step="0.01"
+                    disabled
+                    required
+                /></label>
+                <label for="consumption"
+                  >Расход, л/100 км<input
+                    id="consumption"
+                    name="consumption"
+                    type="number"
+                    inputmode="decimal"
+                    value="10"
+                    min="0"
+                    max="100"
+                    step="0.1"
+                    required
+                /></label>
+                <label for="fuel-price"
+                  >Топливо, ₽/л<input
+                    id="fuel-price"
+                    name="fuelPrice"
+                    type="number"
+                    inputmode="decimal"
+                    value="65"
+                    min="0"
+                    max="1000"
+                    step="0.01"
+                    required
+                /></label>
+                <label for="commission"
+                  >Комиссии, %<input
+                    id="commission"
+                    name="commission"
+                    type="number"
+                    inputmode="decimal"
+                    value="20"
+                    min="0"
+                    max="100"
+                    step="0.1"
+                    required
+                /></label>
+                <label for="tax"
+                  >Резерв налога, %<input
+                    id="tax"
+                    name="tax"
+                    type="number"
+                    inputmode="decimal"
+                    value="4"
+                    min="0"
+                    max="100"
+                    step="0.1"
+                    required
+                /></label>
+                <label for="other" class="full-width"
+                  >Питание и другие расходы, ₽<input
+                    id="other"
+                    name="other"
+                    type="number"
+                    inputmode="decimal"
+                    value="400"
+                    min="0"
+                    max="1000000"
+                    step="0.01"
+                    required
+                /></label>
+              </div>
+              <p class="input-error" id="calc-error" role="status" hidden>
+                Проверь поля: нужны неотрицательные числа в указанном диапазоне.
+              </p>
+              <noscript
+                ><p class="input-error">
+                  Для интерактивного расчёта включи JavaScript.
+                </p></noscript
+              >
+            </form>
+            <div
+              id="calc-result"
+              class="calc-result"
+              aria-live="polite"
+              aria-atomic="true"
+            >
+              <span class="result-label">Расчётная прибыль за смену</span
+              ><output
+                id="profit"
+                for="revenue distance hours rent wear consumption fuel-price commission tax other"
+                >2 055 ₽</output
+              >
+              <div class="result-rates">
+                <span><strong id="hourly">205,50 ₽</strong> / час</span
+                ><span><strong id="per-km">8,22 ₽</strong> / км</span>
+              </div>
+              <div class="cost-bar" aria-hidden="true">
+                <span id="bar-profit"></span><span id="bar-fees"></span
+                ><span id="bar-fuel"></span><span id="bar-car"></span
+                ><span id="bar-other"></span>
+              </div>
+              <dl class="cost-breakdown">
+                <div>
+                  <dt><i class="dot-fees"></i>Комиссии</dt>
+                  <dd id="cost-fees">1 600 ₽</dd>
+                </div>
+                <div>
+                  <dt><i class="dot-fuel"></i>Топливо</dt>
+                  <dd id="cost-fuel">1 625 ₽</dd>
+                </div>
+                <div>
+                  <dt>
+                    <i class="dot-car"></i
+                    ><span id="car-cost-label">Аренда</span>
+                  </dt>
+                  <dd id="cost-car">2 000 ₽</dd>
+                </div>
+                <div>
+                  <dt><i class="dot-other"></i>Прочие расходы и налог</dt>
+                  <dd id="cost-other">720 ₽</dd>
+                </div>
+              </dl>
+            </div>
+            <p class="calc-disclaimer">
+              Начальные цифры — пример. Налог рассчитан как заданный процент со
+              всей выручки; фактическая налоговая база может отличаться.
+              Амортизация — потеря стоимости автомобиля, обслуживание учитывай в
+              прочих расходах.
+            </p>
+          </div>
+        </div>
+      </section>
 
-    <section class="faq wrap section" aria-labelledby="faq-title"><h2 id="faq-title">Перед первой сменой</h2><div class="faq-list"><details><summary>Как установить приложение?</summary><p>Скачай APK на Android-телефон и открой файл. При необходимости разреши установку из этого источника в настройках Android. Это тестовая сборка, она пока не опубликована в Google Play. После установки укажи цену топлива и расходы в «Гараже».</p></details><details><summary>Что уже работает, а что появится позже?</summary><p>Уже доступны ручной учёт смен, заказов и расходов, перерывы, GPS-пробег, история, статистика и экспорт JSON. Интеграции с агрегаторами, OBD, облачная синхронизация и импорт из экспорта пока не реализованы. Точность GPS и работу при погашенном экране ещё нужно проверить в реальных сменах.</p></details><details><summary>Почему прибыль отличается от денег на руках?</summary><p>Заправка оплачивается сейчас, но топливо расходуется постепенно. Амортизация и резерв налога тоже влияют на расчётный заработок. Поэтому в приложении отдельно показаны расчётная прибыль и движение денег по записанным операциям.</p></details><details><summary>Что будет с данными при удалении приложения?</summary><p>Локальный дневник удалится вместе с приложением. Сохраняй JSON-экспорт через раздел «Дневник». Автоматического облачного backup и пользовательского восстановления из экспорта в первой версии нет.</p></details></div></section>
-  </main>
-  <footer class="footer wrap"><a class="brand" href="#" aria-label="В начало страницы"><img src="favicon.svg" width="30" height="30" alt=""><span>true mile<span class="brand-period">.</span></span></a><p>Знай, сколько остаётся.</p><a href="https://github.com/intent-garden/true-mile-site">Проект на GitHub</a></footer>
-</body>
+      <section
+        class="section wrap principles"
+        aria-labelledby="principles-title"
+      >
+        <div>
+          <div class="eyebrow">На твоей стороне</div>
+          <h2 id="principles-title">
+            Личный дневник.<br />В буквальном смысле.
+          </h2>
+        </div>
+        <div class="principle-list">
+          <article>
+            <span aria-hidden="true">◎</span>
+            <div>
+              <h3>Без аккаунта и интернета</h3>
+              <p>
+                Установи, настрой автомобиль и начни смену. Учёт работает
+                локально.
+              </p>
+            </div>
+          </article>
+          <article>
+            <span aria-hidden="true">⌖</span>
+            <div>
+              <h3>GPS — по желанию</h3>
+              <p>
+                Включай запись пробега во время смены. Итог сверяется по
+                одометру; адаптер OBD не нужен.
+              </p>
+            </div>
+          </article>
+          <article>
+            <span aria-hidden="true">□</span>
+            <div>
+              <h3>Твои записи остаются твоими</h3>
+              <p>
+                Данные приложения хранятся на телефоне. Экспортируй журнал,
+                чтобы сохранить копию.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section
+        class="download-section wrap"
+        id="download"
+        aria-labelledby="download-title"
+      >
+        <div class="download-card">
+          <div>
+            <div class="eyebrow">True Mile для Android</div>
+            <h2 id="download-title">Следующая смена —<br />с ясным итогом.</h2>
+            <p>
+              Первый рабочий срез уже можно попробовать.<br />Начни с настройки
+              автомобиля в «Гараже».
+            </p>
+          </div>
+          <div class="download-actions">
+            <a
+              class="button primary download-button"
+              href="downloads/true-mile-0.1.0.apk"
+              download
+              >Скачать APK<span
+                >v0.1.0 · <span id="apk-size">9,8 МБ</span></span
+              ></a
+            ><span class="download-meta"
+              >Android 8.0 и новее · тестовая сборка</span
+            ><a class="checksum-link" href="downloads/SHA256SUMS"
+              >Контрольная сумма SHA-256</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="faq wrap section" aria-labelledby="faq-title">
+        <h2 id="faq-title">Перед первой сменой</h2>
+        <div class="faq-list">
+          <details>
+            <summary>Как установить приложение?</summary>
+            <p>
+              Скачай APK на Android-телефон и открой файл. При необходимости
+              разреши установку из этого источника в настройках Android. Это
+              тестовая сборка, она пока не опубликована в Google Play. После
+              установки укажи цену топлива и расходы в «Гараже».
+            </p>
+          </details>
+          <details>
+            <summary>Что уже работает, а что появится позже?</summary>
+            <p>
+              Уже доступны ручной учёт смен, заказов и расходов, перерывы,
+              GPS-пробег, история, статистика и экспорт JSON. Интеграции с
+              агрегаторами, OBD, облачная синхронизация и импорт из экспорта
+              пока не реализованы. Точность GPS и работу при погашенном экране
+              ещё нужно проверить в реальных сменах.
+            </p>
+          </details>
+          <details>
+            <summary>Почему прибыль отличается от денег на руках?</summary>
+            <p>
+              Заправка оплачивается сейчас, но топливо расходуется постепенно.
+              Амортизация и резерв налога тоже влияют на расчётный заработок.
+              Поэтому в приложении отдельно показаны расчётная прибыль и
+              движение денег по записанным операциям.
+            </p>
+          </details>
+          <details>
+            <summary>Что будет с данными при удалении приложения?</summary>
+            <p>
+              Локальный дневник удалится вместе с приложением. Сохраняй
+              JSON-экспорт через раздел «Дневник». Автоматического облачного
+              backup и пользовательского восстановления из экспорта в первой
+              версии нет.
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer class="footer wrap">
+      <a class="brand" href="#" aria-label="В начало страницы"
+        ><img src="favicon.svg" width="30" height="30" alt="" /><span
+          >true mile<span class="brand-period">.</span></span
+        ></a
+      >
+      <p>Знай, сколько остаётся.</p>
+      <a href="https://github.com/intent-garden/true-mile-site"
+        >Проект на GitHub</a
+      >
+    </footer>
+  </body>
 </html>
