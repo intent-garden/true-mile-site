@@ -4,6 +4,7 @@ import assert from "node:assert/strict";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const releases = JSON.parse(readFileSync(root + "releases.json", "utf8"));
+const metrika = readFileSync(root + "partials/metrika.html", "utf8").trim();
 assert(releases.length >= 3);
 assert.equal(new Set(releases.map((r) => r.version)).size, releases.length);
 const escape = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -34,7 +35,9 @@ const section = `<!-- changelog:start -->
       <!-- changelog:end -->`;
 const home = readFileSync(root + "public/index.html", "utf8");
 assert(home.includes("<!-- changelog:start -->") && home.includes("<!-- changelog:end -->"));
-const updated = home.replace(/<!-- changelog:start -->[\s\S]*?<!-- changelog:end -->/, section);
+const counterBlock = /<!-- Yandex\.Metrika counter -->[\s\S]*?<!-- \/Yandex\.Metrika counter -->/;
+const withCounter = counterBlock.test(home) ? home.replace(counterBlock, () => metrika) : home.replace("<body>", () => `<body>\n${metrika}`);
+const updated = withCounter.replace(/<!-- changelog:start -->[\s\S]*?<!-- changelog:end -->/, section);
 const archive = `<!doctype html>
 <html lang="ru">
   <head>
@@ -48,6 +51,7 @@ const archive = `<!doctype html>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+${metrika}
     <a class="skip-link" href="#main">К содержимому</a>
     <header class="header wrap">
       <a class="brand" href="./" aria-label="True Mile — главная"><img src="favicon.svg" width="34" height="34" alt="" /><span>true mile<span class="brand-period">.</span></span></a>
