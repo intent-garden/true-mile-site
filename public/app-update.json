@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "0.1.12",
-  "apkUrl": "https://truemile.ru/downloads/true-mile-0.1.12.apk",
-  "sha256": "c389c8c9c59bebe3f724796038b1dba0aa8efb535c5ac7f1787f58b200abe490",
-  "sizeBytes": 10543775,
-  "notes": "Локальная карточка и вход по PIN. Новые версии можно проверять, скачивать и устанавливать из раздела «Профиль»."
+  "versionCode": 14,
+  "versionName": "0.1.13",
+  "apkUrl": "https://truemile.ru/downloads/true-mile-0.1.13.apk",
+  "sha256": "94e60e41418f6eebc28c8e1b9867bf6e8e7a822dab54717f8acba5d512c6394a",
+  "sizeBytes": 10205327,
+  "notes": "Общий результат учитывает минус предыдущих смен той же машины. Нулевое повторное начисление аренды больше не скрывает остаток до выхода в ноль."
 }
