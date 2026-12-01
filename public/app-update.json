@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "0.1.13",
-  "apkUrl": "https://truemile.ru/downloads/true-mile-0.1.13.apk",
-  "sha256": "94e60e41418f6eebc28c8e1b9867bf6e8e7a822dab54717f8acba5d512c6394a",
+  "versionCode": 15,
+  "versionName": "0.1.14",
+  "apkUrl": "https://truemile.ru/downloads/true-mile-0.1.14.apk",
+  "sha256": "242d449e51736447a0a0143db3952752e917d8dd257e398a61d73c7b16bfb3da",
   "sizeBytes": 10205327,
-  "notes": "Общий результат учитывает минус предыдущих смен той же машины. Нулевое повторное начисление аренды больше не скрывает остаток до выхода в ноль."
+  "notes": "Новый PIN стал короче: четыре цифры при регистрации, смене и восстановлении. Старый шестизначный код работает до замены в профиле."
 }
