@@ -22,6 +22,8 @@ jobs:
           node-version: "22"
       - name: Check generated changelog
         run: node scripts/generate-changelog.mjs --check
+      - name: Check APK update manifest
+        run: node scripts/generate-app-update.mjs --check
       - name: Test calculator
         run: npm test
       - uses: actions/configure-pages@v5
