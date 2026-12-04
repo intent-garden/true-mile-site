@@ -72,7 +72,7 @@ ${metrika}
       </div>
       <a class="text-link" href="./#download">Скачать актуальную версию</a>
     </main>
-    <footer class="footer wrap"><a class="brand" href="./">true mile<span class="brand-period">.</span></a><p>Знай, сколько остаётся.</p><a href="./">На главную</a></footer>
+    <footer class="footer wrap"><a class="brand" href="./">true mile<span class="brand-period">.</span></a><p>Знай, сколько остаётся. <a href="privacy.html">Конфиденциальность</a></p><a href="./">На главную</a></footer>
   </body>
 </html>
 `;
