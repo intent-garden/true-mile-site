@@ -1,8 +1,8 @@
 {
-  "versionCode": 23,
-  "versionName": "0.1.22",
-  "apkUrl": "https://truemile.ru/downloads/true-mile-0.1.22.apk",
-  "sha256": "a8965428fe2f9dbe5d950a539fba8876d5c84617ef49b7bdb434e40bf6b33c92",
-  "sizeBytes": 10418319,
-  "notes": "При запуске финансовый результат и аренда восстанавливаются один раз после чтения журнала, а не после каждой GPS-записи."
+  "versionCode": 24,
+  "versionName": "0.1.23",
+  "apkUrl": "https://truemile.ru/downloads/true-mile-0.1.23.apk",
+  "sha256": "82a3bffbff6c96365a61137465f3f42c1334d3f52ac105d9a82a5529aa503eff",
+  "sizeBytes": 10468613,
+  "notes": "В профиле появилась кнопка сжатия базы. GPS-записи упаковываются без удаления измерений; показывается размер до и после. Полный JSON-экспорт записывается потоком."
 }
