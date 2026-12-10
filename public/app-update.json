@@ -1,8 +1,8 @@
 {
-  "versionCode": 24,
-  "versionName": "0.1.23",
-  "apkUrl": "https://truemile.ru/downloads/true-mile-0.1.23.apk",
-  "sha256": "82a3bffbff6c96365a61137465f3f42c1334d3f52ac105d9a82a5529aa503eff",
-  "sizeBytes": 10468613,
-  "notes": "В профиле появилась кнопка сжатия базы. GPS-записи упаковываются без удаления измерений; показывается размер до и после. Полный JSON-экспорт записывается потоком."
+  "versionCode": 25,
+  "versionName": "0.1.24",
+  "apkUrl": "https://truemile.ru/downloads/true-mile-0.1.24.apk",
+  "sha256": "33e92fb677608be729710b5f19f89653b586b9003ec5abdb6ba9377265e045ca",
+  "sizeBytes": 10434703,
+  "notes": "Агрегатор и тариф подставляются из предыдущей поездки. Возврат к отложенному вводу всегда рядом с нижними кнопками."
 }
