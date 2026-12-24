@@ -1,8 +1,8 @@
 {
-  "versionCode": 26,
-  "versionName": "0.1.25",
-  "apkUrl": "https://truemile.ru/downloads/true-mile-0.1.25.apk",
-  "sha256": "57040bb329d23b8673a03ac73cec5d314f7d7c648061537c3c79857a330f0499",
-  "sizeBytes": 10467471,
-  "notes": "В гараже — штрафы выбранной машины, в профиле — личные штрафы. Оплата со скидкой, история правок и отдельный итог после штрафов в статистике."
+  "versionCode": 27,
+  "versionName": "0.1.26",
+  "apkUrl": "https://truemile.ru/downloads/true-mile-0.1.26.apk",
+  "sha256": "1b99f860c4d86bf05881d8102dca38ff5581d354543588f23cf615c5088ca761",
+  "sizeBytes": 10500239,
+  "notes": "В гараже можно выбрать бензин с газом или подключаемый гибрид. Запасы и цены учитываются отдельно."
 }
